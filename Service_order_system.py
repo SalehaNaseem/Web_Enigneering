@@ -7,13 +7,14 @@ print("Enter your Details:")
 Name=input("Enter your name=")
 Area=input("Enter your Area=")
 Phone=input("Enter your Phone Number=").strip().replace("-","")
-Ideal_length=11
-
-if len(Phone)!=Ideal_length:
-    print("-----Wrong Phone Number-----")
-    while len(Phone)==Ideal_length:
-        Phone=input("Enter your 11 digit Phone Number=").strip().replace("-","")
-
+Ideal_length=13
+while True:
+    Phone = input("Enter your phone number: ").strip().replace("-", "")
+    if len(Phone) == Ideal_length and Phone.startswith("+92"):
+        break
+    else:
+        print("-----Wrong Phone Number-----")
+        print("Enter a 13-digit number starting with +92")
 print(line)
 Service_hours=5
 AC_service=1000
