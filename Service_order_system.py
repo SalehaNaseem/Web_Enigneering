@@ -7,10 +7,12 @@ print("Enter your Details:")
 Name=input("Enter your name=")
 Area=input("Enter your Area=")
 Phone=input("Enter your Phone Number=").strip().replace("-","")
-Ideal_length=13
+Ideal_length=11
+
 if len(Phone)!=Ideal_length:
     print("-----Wrong Phone Number-----")
-    Phone=input("Enter your 13 digit Phone Number=").strip().replace("-","")
+    while len(Phone)==Ideal_length:
+        Phone=input("Enter your 11 digit Phone Number=").strip().replace("-","")
 
 print(line)
 Service_hours=5
@@ -53,10 +55,9 @@ else:
         bill=Electrician_service
     print(line)
 
-print("Thankyou for Order", Name)
+print(f"Thankyou for Order for Service", Name)
 print("Our Representative will arrive to", Area)
 print("your contact no is", Phone)
 print(f"Your total Bill payable is {bill:,}")
-
 
 
